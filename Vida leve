@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vida Leve — Emagreça com Saúde</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#16a34a;
+  --secondary:#facc15;
+  --bg:#f9fafb;
+  --text:#1e293b;
+  --muted:#64748b;
+  --radius:16px;
+  --shadow:0 6px 20px rgba(0,0,0,0.1);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:"Inter",sans-serif;line-height:1.6;}
+h1,h2,h3{font-family:"Montserrat",sans-serif;color:var(--primary);}
+a{text-decoration:none;}
+.container{max-width:1100px;margin:0 auto;padding:24px;}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px;color:var(--primary);}
+nav a{margin-left:20px;font-weight:600;color:var(--muted);}
+nav a:hover{color:var(--primary);}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;margin:40px 0;}
+.hero img{width:100%;border-radius:20px;box-shadow:var(--shadow);}
+.hero-text h1{font-size:34px;margin-bottom:14px;}
+.hero-text p{color:var(--muted);margin-bottom:18px;}
+.btn{display:inline-block;padding:12px 20px;border-radius:12px;background:linear-gradient(90deg,var(--primary),var(--secondary));color:white;font-weight:700;transition:0.3s;}
+.btn:hover{transform:translateY(-3px);box-shadow:0 6px 16px rgba(0,0,0,0.2);}
+.section{margin:60px 0;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.card{background:white;border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);transition:0.3s;cursor:pointer;}
+.card:hover{transform:translateY(-5px);box-shadow:0 10px 25px rgba(0,0,0,0.15);}
+.card img{width:100%;height:180px;object-fit:cover;border-radius:12px;margin-bottom:12px;transition:0.3s;}
+.card img:hover{transform:scale(1.05);}
+.price{font-size:18px;font-weight:700;margin:8px 0;}
+.cart-btn{background:var(--primary);color:white;padding:10px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:600;transition:0.3s;}
+.cart-btn:hover{background:#15803d;transform:scale(1.05);}
+#cart{background:#fff7ed;border:2px solid var(--secondary);padding:20px;border-radius:16px;margin-bottom:40px;}
+#cart ul{margin:0 0 12px 20px;}
+#checkoutBtn{background:var(--secondary);color:#1e293b;padding:10px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:600;}
+.testimonials{background:#f0fdf4;padding:30px;border-radius:16px;margin-top:40px;}
+.testimonial{margin-bottom:16px;}
+.testimonial p{font-style:italic;color:var(--muted);}
+.testimonial h4{margin-top:6px;color:var(--primary);}
+.newsletter{background:linear-gradient(135deg,#fef9c3,#fde68a);padding:30px;border-radius:20px;text-align:center;margin-top:40px;}
+.newsletter input{padding:10px;border-radius:10px;border:1px solid #cbd5e1;margin-right:8px;width:220px;}
+form input, form select, form textarea{width:100%;padding:10px;margin:6px 0 12px 0;border-radius:8px;border:1px solid #cbd5e1;}
+footer{text-align:center;font-size:14px;color:var(--muted);margin-top:40px;padding:20px 0;}
+@media(max-width:800px){
+  .hero{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <div class="logo">🌱 Vida Leve</div>
+  <nav>
+    <a href="#produtos">Produtos</a>
+    <a href="#receitas">Receitas</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#checkout">Checkout</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Emagreça com Saúde e Prazer</h1>
+    <p>Descubra receitas, aulas e programas para perder peso sem remédios ou dietas radicais.</p>
+    <a href="#produtos" class="btn">Conheça os Produtos</a>
+  </div>
+  <div>
+    <img src="https://source.unsplash.com/600x400/?healthy,food" alt="Alimentação saudável">
+  </div>
+</section>
+
+<section id="produtos" class="section">
+<h2>Produtos em Destaque</h2>
+<div class="grid-3">
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?ebook,healthy" alt="E-book Dieta Fit">
+    <h3>E-book Dieta Fit</h3>
+    <div class="price">R$ 350</div>
+    <button class="cart-btn" data-name="E-book Dieta Fit" data-price="350">Adicionar ao carrinho</button>
+  </div>
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?meal,recipe" alt="Pacote de Receitas">
+    <h3>Pacote de 50 Receitas Fit</h3>
+    <div class="price">R$ 299</div>
+    <button class="cart-btn" data-name="Pacote de 50 Receitas Fit" data-price="299">Adicionar ao carrinho</button>
+  </div>
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?vegan,food" alt="Receitas Veganas">
+    <h3>Receitas Veganas</h3>
+    <div class="price">R$ 399</div>
+    <button class="cart-btn" data-name="Receitas Veganas" data-price="399">Adicionar ao carrinho</button>
+  </div>
+</div>
+</section>
+
+<section id="cart" class="section">
+<h2>Carrinho</h2>
+<ul id="cartItems"></ul>
+<p>Total: R$ <span id="cartTotal">0</span></p>
+<label>Aplicar cupom:</label>
+<input type="text" id="coupon" placeholder="Digite seu cupom">
+<button id="applyCoupon" class="btn">Aplicar Desconto</button><br><br>
+<button id="checkoutBtn">Ir para Checkout</button>
+</section>
+
+<section id="checkout" class="section">
+<h2>Finalizar Compra</h2>
+<form id="checkoutForm">
+<label>Nome completo:</label>
+<input type="text" name="nome" required>
+<label>E-mail:</label>
+<input type="email" name="email" required>
+<label>Endereço:</label>
+<input type="text" name="endereco" required>
+<label>Forma de pagamento:</label>
+<select name="pagamento" required>
+  <option value="pix">Pix</option>
+  <option value="cartao">Cartão de Crédito</option>
+  <option value="boleto">Boleto</option>
+</select>
+<button type="submit" class="btn">Confirmar Pagamento</button>
+</form>
+</section>
+
+<section id="receitas" class="section">
+<h2>Receitas Fit</h2>
+<div class="grid-3">
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?salad" alt="Salada Detox">
+    <h3>Salada Detox</h3>
+    <p>Mix de folhas, frutas e sementes, perfeita para almoço leve.</p>
+  </div>
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?chicken,healthy" alt="Frango Grelhado">
+    <h3>Frango Grelhado com Legumes</h3>
+    <p>Alto teor proteico, baixo carboidrato, ideal para o jantar.</p>
+  </div>
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?smoothie,healthy" alt="Smoothie Verde">
+    <h3>Smoothie Verde</h3>
+    <p>Bebida detox rica em fibras e vitaminas, ótima para o café da manhã.</p>
+  </div>
+</div>
+</section>
+
+<section id="depoimentos" class="testimonials">
+<h2>Comentários de Clientes</h2>
+<div id="testimonialList">
+<div class="testimonial">
+  <p>"Adorei as receitas, consegui perder peso sem sofrimento!"</p>
+  <h4>– Ana S.</h4>
+</div>
+<div class="testimonial">
+  <p>"Os treinos em casa são práticos e eficientes."</p>
+  <h4>– Carlos M.</h4>
+</div>
+</div>
+<h3>Deixe seu comentário</h3>
+<form id="commentForm">
+<textarea id="commentText" rows="3" placeholder="Digite seu comentário" required></textarea>
+<input type="text" id="commentName" placeholder="Seu nome" required>
+<button type="submit" class="btn">Enviar Comentário</button>
+</form>
+</section>
+
+<footer>
+<p>© <span id="year"></span> Vida Leve — Todos os direitos reservados.</p>
+</footer>
+</div>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Carrinho persistente
+let cart = JSON.parse(localStorage.getItem('cart')) || [];
+const cartItems = document.getElementById('cartItems');
+const cartTotal = document.getElementById('cartTotal');
+
+function renderCart(){
+  cartItems.innerHTML = '';
+  let total = 0;
+  cart.forEach(item=>{
+    const li = document.createElement('li');
+    li.textContent = `${item.name} - R$ ${item.price}`;
+    cartItems.appendChild(li);
+    total += item.price;
+  });
+  cartTotal.textContent = total.toFixed(2);
+  document.getElementById('cart').style.display = cart.length ? 'block' : 'none';
+  localStorage.setItem('cart', JSON.stringify(cart));
+}
+renderCart();
+
+document.querySelectorAll('.cart-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const name = btn.getAttribute('data-name');
+    const price = parseFloat(btn.getAttribute('data-price'));
+    cart.push({name,price});
+    renderCart();
+  });
+});
+
+document.getElementById('checkoutBtn').addEventListener('click',()=>{
+  document.getElementById('checkout').scrollIntoView({behavior:'smooth'});
+});
+
+// Cupom de desconto simples
+document.getElementById('applyCoupon').addEventListener('click',()=>{
+  const code = document.getElementById('coupon').value.trim();
+  let total = cart.reduce((sum,item)=>sum+item.price,0);
+  if(code.toUpperCase() === "VIDALEVE10"){
+    total *= 0.9;
+    alert("Cupom aplicado: 10% de desconto!");
+  } else {
+    alert("Cupom inválido");
+  }
+  cartTotal.textContent = total.toFixed(2);
+});
+
+// Checkout simulado
+document.getElementById('checkoutForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  alert("Compra simulada! Integração real com Pix, cartão ou boleto deve ser feita via gateway.");
+  cart = [];
+  renderCart();
+  this.reset();
+});
+
+// Comentários interativos
+document.getElementById('commentForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const text = document.getElementById('commentText').value;
+  const name = document.getElementById('commentName').value;
+  const div = document.createElement('div');
+  div.className = 'testimonial';
+  div.innerHTML = `<p>"${text}"</p><h4>– ${name}</h4>`;
+  document.getElementById('testimonialList').appendChild(div);
+  this.reset();
+});
+</script>
+</body>
+</html>
